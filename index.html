@@ -58,9 +58,6 @@
       <button id="nav-shelf-btn" class="nav-btn w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 transition-colors">
         <i class="fas fa-compact-disc mr-2 text-slate-400" aria-hidden="true"></i>Estantería
       </button>
-      <button id="nav-predictions-btn" class="nav-btn w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 transition-colors">
-        <i class="fas fa-trophy mr-2 text-slate-400" aria-hidden="true"></i>Predicciones
-      </button>
       <button id="nav-photography-btn" class="nav-btn w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 transition-colors">
         <i class="fas fa-camera mr-2 text-slate-400" aria-hidden="true"></i>Fotografía
       </button>
@@ -164,7 +161,7 @@
     <section id="profile-view" class="hidden" aria-label="Perfil de usuario">
       <div class="max-w-3xl mx-auto bg-slate-900 p-6 md:p-8 rounded-3xl border border-yellow-500/20">
         <h2 class="title-serif text-yellow-500 text-3xl mb-1">Perfil</h2>
-        <p class="text-slate-400 mb-6 text-sm">Tu nombre y foto aparecen junto a tus votos y predicciones.</p>
+        <p class="text-slate-400 mb-6 text-sm">Tu nombre y foto aparecen junto a tus votos y recomendaciones.</p>
         <div class="grid md:grid-cols-[160px,1fr] gap-6 items-start">
           <div class="flex flex-col items-center gap-3">
             <img id="profile-photo-preview" src="" alt="Foto de perfil"
@@ -194,7 +191,7 @@
     <section id="groups-view" aria-label="Cartelera">
       <div class="relative flex items-center gap-3 mb-8">
         <div class="relative">
-          <button id="current-day-title" class="text-3xl md:text-4xl font-bold flex items-center gap-3 hover:text-yellow-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500 rounded-lg px-1" onclick="toggleMenu()">
+          <button id="current-day-title" class="text-3xl md:text-4xl font-bold flex items-center gap-3 hover:text-yellow-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500 rounded-lg px-1">
             <span id="current-day-label"></span>
             <i class="fas fa-chevron-down text-lg text-yellow-500" aria-hidden="true"></i>
           </button>
@@ -253,10 +250,10 @@
           </div>
           
           <div class="flex bg-slate-950 border border-slate-800 rounded-xl p-1 shadow-inner">
-            <button id="rec-view-carousel-btn" onclick="switchRecViewMode('carousel')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 bg-yellow-500 text-black shadow">
+            <button id="rec-view-carousel-btn" class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 bg-yellow-500 text-black shadow">
               <i class="fas fa-layer-group"></i> Carrusel
             </button>
-            <button id="rec-view-grid-btn" onclick="switchRecViewMode('grid')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 text-slate-400 hover:text-slate-200">
+            <button id="rec-view-grid-btn" class="px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 text-slate-400 hover:text-slate-200">
               <i class="fas fa-th-large"></i> Rejilla
             </button>
           </div>
@@ -347,30 +344,6 @@
       </div>
     </section>
     
-    <!-- === VISTA: PREDICCIONES === -->
-    <section id="predictions-view" class="hidden" aria-label="Predicciones Oscar">
-      <div id="predictions-layout" class="max-w-5xl mx-auto grid lg:grid-cols-1 gap-6">
-        <div id="predictions-form-card" class="hidden bg-slate-900 p-6 rounded-3xl border border-yellow-500/20">
-          <h2 class="title-serif text-yellow-500 text-3xl mb-1">Predicciones Oscar</h2>
-          <p class="text-slate-400 text-sm mb-6">Elige tu favorita en cada categoría.</p>
-          <div id="predictions-form" class="space-y-3"></div>
-          <button id="save-predictions-btn" class="mt-6 w-full bg-yellow-500 hover:bg-yellow-400 text-black p-3 rounded-xl font-black transition-all shadow-lg shadow-yellow-500/20">
-            Guardar quiniela
-          </button>
-        </div>
-        <div class="bg-slate-900 p-6 rounded-3xl border border-yellow-500/20">
-          <div class="flex items-center justify-between gap-3 mb-1">
-            <h3 class="title-serif text-yellow-500 text-2xl">Ranking</h3>
-            <button id="toggle-predictions-edit-btn" class="bg-yellow-500 hover:bg-yellow-400 text-black px-3 py-2 rounded-xl font-bold text-sm transition-all shadow-lg shadow-yellow-500/20">
-              Crear encuesta
-            </button>
-          </div>
-          <p class="text-slate-500 text-xs mb-4">Los puntos se activan cuando haya ganadoras oficiales.</p>
-          <div id="predictions-ranking" class="space-y-2"></div>
-        </div>
-      </div>
-    </section>
-
     <!-- === VISTA: FOTOGRAFÍA === -->
     <section id="photography-view" class="hidden" aria-label="Composición de fotografías">
       <div class="max-w-3xl mx-auto bg-slate-900 p-6 md:p-8 rounded-3xl border border-yellow-500/20 shadow-2xl">

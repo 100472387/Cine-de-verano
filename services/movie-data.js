@@ -1,6 +1,7 @@
 import { fetchWithTimeout } from "../utils.js";
+import { FALLBACK_POSTER } from "../modules/app-constants.js";
 
-export const FALLBACK_POSTER = "https://images.unsplash.com/photo-1485846234645-a62644f84728";
+export { FALLBACK_POSTER };
 
 const OMDB_API_KEY = "8b02fcfe";
 const movieCache = new Map();
